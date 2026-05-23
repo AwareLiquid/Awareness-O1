@@ -4,10 +4,13 @@ import torch
 import gradio as gr
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
-# Optional: Add local O1 path to access MT-LNN module if running locally
-# Change this path if deploying to a cloud server
-O1_REPO_PATH = r"E:\O1"
-if os.path.exists(O1_REPO_PATH) and O1_REPO_PATH not in sys.path:
+# --- 0. 动态加载 MT-LNN 依赖 (云端自适应) ---
+O1_REPO_PATH = os.environ.get("O1_REPO_PATH", "./O1")
+if not os.path.exists(O1_REPO_PATH):
+    print("Cloud Env Detected: Cloning O1 repository for MT-LNN dependencies...")
+    os.system("git clone https://github.com/everest-an/O1.git " + O1_REPO_PATH)
+
+if O1_REPO_PATH not in sys.path:
     sys.path.append(O1_REPO_PATH)
 
 try:
