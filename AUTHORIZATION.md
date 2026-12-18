@@ -15,8 +15,9 @@ This authorization:
 - does not transfer ownership of the repository or its copyright;
 - does not grant the right to sublicense the repository contents to third
   parties outside the authorized party;
-- does not grant write/push access to the GitHub repository; repository
-  collaboration is separate from this usage grant;
+- is separate from GitHub repository access; the authorized party is invited
+  as a collaborator with push (write) permission, which the Grantor may
+  change or revoke independently;
 - does not override the licenses of third-party components, which remain
   under their original terms.
 
