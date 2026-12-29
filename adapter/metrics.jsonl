@@ -1,0 +1,122 @@
+{"total_step": 500, "phase": "resume_init", "val_ppl": 15.532349634334437, "tokens": 264192}
+{"total_step": 750, "opt_step": 250, "phase": "train", "val_ppl": 14.814404558951656, "tokens": 264192}
+{"total_step": 1000, "opt_step": 500, "phase": "train", "val_ppl": 14.625353239168746, "tokens": 264192}
+{"total_step": 1250, "opt_step": 750, "phase": "train", "val_ppl": 14.551711648830667, "tokens": 264192}
+{"total_step": 1500, "opt_step": 1000, "phase": "train", "val_ppl": 14.518205852334422, "tokens": 264192}
+{"total_step": 1750, "opt_step": 1250, "phase": "train", "val_ppl": 14.50768531594564, "tokens": 264192}
+{"total_step": 2000, "opt_step": 1500, "phase": "train", "val_ppl": 14.502702283330223, "tokens": 264192}
+{"total_step": 2250, "opt_step": 1750, "phase": "train", "val_ppl": 14.505307596321387, "tokens": 264192}
+{"total_step": 2500, "opt_step": 2000, "phase": "train", "val_ppl": 14.503844834662697, "tokens": 264192}
+{"total_step": 2500, "phase": "resume_init", "val_ppl": 14.503844834662697, "tokens": 264192}
+{"total_step": 2750, "opt_step": 250, "phase": "train", "val_ppl": 14.428687251818383, "tokens": 264192}
+{"total_step": 3000, "opt_step": 500, "phase": "train", "val_ppl": 14.38602904212115, "tokens": 264192}
+{"total_step": 3250, "opt_step": 750, "phase": "train", "val_ppl": 14.362776696788982, "tokens": 264192}
+{"total_step": 3500, "opt_step": 1000, "phase": "train", "val_ppl": 14.352263191111751, "tokens": 264192}
+{"total_step": 3750, "opt_step": 1250, "phase": "train", "val_ppl": 14.348085645429334, "tokens": 264192}
+{"total_step": 4000, "opt_step": 1500, "phase": "train", "val_ppl": 14.348387545264476, "tokens": 264192}
+{"total_step": 4250, "opt_step": 1750, "phase": "train", "val_ppl": 14.34668610863375, "tokens": 264192}
+{"total_step": 4500, "opt_step": 2000, "phase": "train", "val_ppl": 14.345820333087103, "tokens": 264192}
+{"total_step": 4500, "phase": "resume_init", "val_ppl": 14.345820333087103, "tokens": 264192}
+{"total_step": 4750, "opt_step": 250, "phase": "train", "val_ppl": 14.316472593833799, "tokens": 264192}
+{"total_step": 5000, "opt_step": 500, "phase": "train", "val_ppl": 14.29411613152436, "tokens": 264192}
+{"total_step": 5250, "opt_step": 750, "phase": "train", "val_ppl": 14.286754895740193, "tokens": 264192}
+{"total_step": 5500, "opt_step": 1000, "phase": "train", "val_ppl": 14.279777608960979, "tokens": 264192}
+{"total_step": 5750, "opt_step": 1250, "phase": "train", "val_ppl": 14.27816230055413, "tokens": 264192}
+{"total_step": 6000, "opt_step": 1500, "phase": "train", "val_ppl": 14.27574022142249, "tokens": 264192}
+{"total_step": 6250, "opt_step": 1750, "phase": "train", "val_ppl": 14.276770270247829, "tokens": 264192}
+{"total_step": 6500, "opt_step": 2000, "phase": "train", "val_ppl": 14.276152947075197, "tokens": 264192}
+{"total_step": 6500, "phase": "resume_init", "val_ppl": 14.276152947075197, "tokens": 264192}
+{"total_step": 6750, "opt_step": 250, "phase": "train", "val_ppl": 14.259240224754707, "tokens": 264192}
+{"total_step": 7000, "opt_step": 500, "phase": "train", "val_ppl": 14.24852658805005, "tokens": 264192}
+{"total_step": 7250, "opt_step": 750, "phase": "train", "val_ppl": 14.241275385858906, "tokens": 264192}
+{"total_step": 7500, "opt_step": 1000, "phase": "train", "val_ppl": 14.237160221609912, "tokens": 264192}
+{"total_step": 7750, "opt_step": 1250, "phase": "train", "val_ppl": 14.234470950270133, "tokens": 264192}
+{"total_step": 8000, "opt_step": 1500, "phase": "train", "val_ppl": 14.23507405302952, "tokens": 264192}
+{"total_step": 8250, "opt_step": 1750, "phase": "train", "val_ppl": 14.234532393286003, "tokens": 264192}
+{"total_step": 8500, "opt_step": 2000, "phase": "train", "val_ppl": 14.234060994944826, "tokens": 264192}
+{"total_step": 8500, "phase": "resume_init", "val_ppl": 14.234060994944826, "tokens": 264192}
+{"total_step": 8750, "opt_step": 250, "phase": "train", "val_ppl": 14.221045090210126, "tokens": 264192}
+{"total_step": 9000, "opt_step": 500, "phase": "train", "val_ppl": 14.212154927100878, "tokens": 264192}
+{"total_step": 9250, "opt_step": 750, "phase": "train", "val_ppl": 14.209074747077397, "tokens": 264192}
+{"total_step": 9500, "opt_step": 1000, "phase": "train", "val_ppl": 14.205411807644696, "tokens": 264192}
+{"total_step": 9750, "opt_step": 1250, "phase": "train", "val_ppl": 14.203807365913837, "tokens": 264192}
+{"total_step": 10000, "opt_step": 1500, "phase": "train", "val_ppl": 14.204493007646962, "tokens": 264192}
+{"total_step": 10250, "opt_step": 1750, "phase": "train", "val_ppl": 14.203150580129806, "tokens": 264192}
+{"total_step": 10500, "opt_step": 2000, "phase": "train", "val_ppl": 14.20357371580306, "tokens": 264192}
+{"total_step": 10500, "phase": "resume_init", "val_ppl": 14.20357371580306, "tokens": 264192}
+{"total_step": 10750, "opt_step": 250, "phase": "train", "val_ppl": 14.194526114454607, "tokens": 264192}
+{"total_step": 11000, "opt_step": 500, "phase": "train", "val_ppl": 14.188829721313214, "tokens": 264192}
+{"total_step": 11250, "opt_step": 750, "phase": "train", "val_ppl": 14.184676689409057, "tokens": 264192}
+{"total_step": 11500, "opt_step": 1000, "phase": "train", "val_ppl": 14.181765665467283, "tokens": 264192}
+{"total_step": 11750, "opt_step": 1250, "phase": "train", "val_ppl": 14.180725094577573, "tokens": 264192}
+{"total_step": 12000, "opt_step": 1500, "phase": "train", "val_ppl": 14.18011005051359, "tokens": 264192}
+{"total_step": 12250, "opt_step": 1750, "phase": "train", "val_ppl": 14.180075993563818, "tokens": 264192}
+{"total_step": 12500, "opt_step": 2000, "phase": "train", "val_ppl": 14.177858484323995, "tokens": 264192}
+{"total_step": 12500, "phase": "resume_init", "val_ppl": 14.177858484323995, "tokens": 264192}
+{"total_step": 12750, "opt_step": 250, "phase": "train", "val_ppl": 14.1731534124332, "tokens": 264192}
+{"total_step": 13000, "opt_step": 500, "phase": "train", "val_ppl": 14.167904165580538, "tokens": 264192}
+{"total_step": 13250, "opt_step": 750, "phase": "train", "val_ppl": 14.164943648226965, "tokens": 264192}
+{"total_step": 13500, "opt_step": 1000, "phase": "train", "val_ppl": 14.162265937051883, "tokens": 264192}
+{"total_step": 13750, "opt_step": 1250, "phase": "train", "val_ppl": 14.161471449900429, "tokens": 264192}
+{"total_step": 14000, "opt_step": 1500, "phase": "train", "val_ppl": 14.159779694656981, "tokens": 264192}
+{"total_step": 14250, "opt_step": 1750, "phase": "train", "val_ppl": 14.161635295813069, "tokens": 264192}
+{"total_step": 14500, "opt_step": 2000, "phase": "train", "val_ppl": 14.160996503766883, "tokens": 264192}
+{"total_step": 14500, "phase": "resume_init", "val_ppl": 14.160996503766883, "tokens": 264192}
+{"total_step": 14750, "opt_step": 250, "phase": "train", "val_ppl": 14.15628032215535, "tokens": 264192}
+{"total_step": 15000, "opt_step": 500, "phase": "train", "val_ppl": 14.151722485215672, "tokens": 264192}
+{"total_step": 15250, "opt_step": 750, "phase": "train", "val_ppl": 14.15029086887827, "tokens": 264192}
+{"total_step": 15500, "opt_step": 1000, "phase": "train", "val_ppl": 14.14661765639151, "tokens": 264192}
+{"total_step": 15750, "opt_step": 1250, "phase": "train", "val_ppl": 14.143957577910024, "tokens": 264192}
+{"total_step": 16000, "opt_step": 1500, "phase": "train", "val_ppl": 14.145710554716958, "tokens": 264192}
+{"total_step": 16250, "opt_step": 1750, "phase": "train", "val_ppl": 14.1459384554368, "tokens": 264192}
+{"total_step": 16500, "opt_step": 2000, "phase": "train", "val_ppl": 14.146469475482279, "tokens": 264192}
+{"total_step": 16500, "phase": "resume_init", "val_ppl": 14.146469475482279, "tokens": 264192}
+{"total_step": 16750, "opt_step": 250, "phase": "train", "val_ppl": 14.138773170682718, "tokens": 264192}
+{"total_step": 17000, "opt_step": 500, "phase": "train", "val_ppl": 14.13724762545109, "tokens": 264192}
+{"total_step": 17250, "opt_step": 750, "phase": "train", "val_ppl": 14.135500791830573, "tokens": 264192}
+{"total_step": 17500, "opt_step": 1000, "phase": "train", "val_ppl": 14.133165394412448, "tokens": 264192}
+{"total_step": 17750, "opt_step": 1250, "phase": "train", "val_ppl": 14.132855106440143, "tokens": 264192}
+{"total_step": 18000, "opt_step": 1500, "phase": "train", "val_ppl": 14.131951721125304, "tokens": 264192}
+{"total_step": 18250, "opt_step": 1750, "phase": "train", "val_ppl": 14.132257692634255, "tokens": 264192}
+{"total_step": 18500, "opt_step": 2000, "phase": "train", "val_ppl": 14.133013436302333, "tokens": 264192}
+{"total_step": 18500, "phase": "resume_init", "val_ppl": 14.133013436302333, "tokens": 264192}
+{"total_step": 18750, "opt_step": 250, "phase": "train", "val_ppl": 14.125839516908442, "tokens": 264192}
+{"total_step": 19000, "opt_step": 500, "phase": "train", "val_ppl": 14.123988475558326, "tokens": 264192}
+{"total_step": 19250, "opt_step": 750, "phase": "train", "val_ppl": 14.12296608254593, "tokens": 264192}
+{"total_step": 19500, "opt_step": 1000, "phase": "train", "val_ppl": 14.119686245260938, "tokens": 264192}
+{"total_step": 19750, "opt_step": 1250, "phase": "train", "val_ppl": 14.119652450865614, "tokens": 264192}
+{"total_step": 20000, "opt_step": 1500, "phase": "train", "val_ppl": 14.120665704610236, "tokens": 264192}
+{"total_step": 20250, "opt_step": 1750, "phase": "train", "val_ppl": 14.120556093857184, "tokens": 264192}
+{"total_step": 20500, "opt_step": 2000, "phase": "train", "val_ppl": 14.119417588576525, "tokens": 264192}
+{"total_step": 20500, "phase": "resume_init", "val_ppl": 14.119417588576525, "tokens": 264192}
+{"total_step": 20750, "opt_step": 250, "phase": "train", "val_ppl": 14.115277634009415, "tokens": 264192}
+{"total_step": 21000, "opt_step": 500, "phase": "train", "val_ppl": 14.114180352627383, "tokens": 264192}
+{"total_step": 21250, "opt_step": 750, "phase": "train", "val_ppl": 14.11420523861068, "tokens": 264192}
+{"total_step": 21300, "phase": "resume_init", "val_ppl": 14.111311259021802, "tokens": 264192}
+{"total_step": 21400, "phase": "resume_init", "val_ppl": 14.10956987281905, "tokens": 264192}
+{"total_step": 21650, "opt_step": 250, "phase": "train", "val_ppl": 14.105020570829607, "tokens": 264192}
+{"total_step": 21900, "opt_step": 500, "phase": "train", "val_ppl": 14.104650513418772, "tokens": 264192}
+{"total_step": 22150, "opt_step": 750, "phase": "train", "val_ppl": 14.102453596047777, "tokens": 264192}
+{"total_step": 22400, "opt_step": 1000, "phase": "train", "val_ppl": 14.101003742979664, "tokens": 264192}
+{"total_step": 22650, "opt_step": 1250, "phase": "train", "val_ppl": 14.101951581658376, "tokens": 264192}
+{"total_step": 22900, "opt_step": 1500, "phase": "train", "val_ppl": 14.101230128540292, "tokens": 264192}
+{"total_step": 23150, "opt_step": 1750, "phase": "train", "val_ppl": 14.099626365578402, "tokens": 264192}
+{"total_step": 23400, "opt_step": 2000, "phase": "train", "val_ppl": 14.100416353706922, "tokens": 264192}
+{"total_step": 23400, "phase": "resume_init", "val_ppl": 14.100416353706922, "tokens": 264192}
+{"total_step": 23400, "phase": "resume_init", "val_ppl": 14.100416353706922, "tokens": 264192}
+{"total_step": 23650, "opt_step": 250, "phase": "train", "val_ppl": 14.097069660839852, "tokens": 264192}
+{"total_step": 23900, "opt_step": 500, "phase": "train", "val_ppl": 14.09684258651043, "tokens": 264192}
+{"total_step": 24150, "opt_step": 750, "phase": "train", "val_ppl": 14.093771716944193, "tokens": 264192}
+{"total_step": 24400, "opt_step": 1000, "phase": "train", "val_ppl": 14.092183648033123, "tokens": 264192}
+{"total_step": 24650, "opt_step": 1250, "phase": "train", "val_ppl": 14.093274608952731, "tokens": 264192}
+{"total_step": 24900, "opt_step": 1500, "phase": "train", "val_ppl": 14.092763271145182, "tokens": 264192}
+{"total_step": 25150, "opt_step": 1750, "phase": "train", "val_ppl": 14.092721453824101, "tokens": 264192}
+{"total_step": 25400, "opt_step": 2000, "phase": "train", "val_ppl": 14.09308192555127, "tokens": 264192}
+{"total_step": 25400, "phase": "resume_init", "val_ppl": 14.09308192555127, "tokens": 264192}
+{"total_step": 25650, "opt_step": 250, "phase": "train", "val_ppl": 14.088457832434356, "tokens": 264192}
+{"total_step": 25900, "opt_step": 500, "phase": "train", "val_ppl": 14.087215908868123, "tokens": 264192}
+{"total_step": 26150, "opt_step": 750, "phase": "train", "val_ppl": 14.088111812746781, "tokens": 264192}
+{"total_step": 26400, "opt_step": 1000, "phase": "train", "val_ppl": 14.085195432854134, "tokens": 264192}
+{"total_step": 26650, "opt_step": 1250, "phase": "train", "val_ppl": 14.084316374086566, "tokens": 264192}
+{"total_step": 26900, "opt_step": 1500, "phase": "train", "val_ppl": 14.084122381492316, "tokens": 264192}
+{"total_step": 27150, "opt_step": 1750, "phase": "train", "val_ppl": 14.08575994251368, "tokens": 264192}

@@ -23,3 +23,9 @@ python app.py
 ```
 
 服务启动后，浏览器打开 `http://127.0.0.1:7860` 即可开始体验！您可以通过上传 PDF 或文本，自动构建您的私人知识库，并开始针对这些文档进行对话。
+
+## 续训 Adapter 权重（Qwen2.5-0.5B-Instruct MT-LNN Adapter）
+
+在官方 500 步 checkpoint 基础上续训 26,400 个 optimizer step（总 step 26,900）：
+WikiText-2 验证 PPL 从底座 **20.7484** → 原始 adapter **15.5323** → 续训后 **14.0843**。
+权重与评估报告见 [Release qwen05-adapter-26900](https://github.com/AwareLiquid/Awareness-O1/releases/tag/qwen05-adapter-26900)，训练脚本与逐次验证曲线见 `adapter/`。

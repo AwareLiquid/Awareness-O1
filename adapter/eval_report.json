@@ -1,0 +1,53 @@
+{
+  "checkpoint": "llama_mt_adapter_026900.pt",
+  "step_total": 26900,
+  "additional_optimizer_steps_from_500": 26400,
+  "tokens_seen_continued": 216268800,
+  "size_bytes": 24897191,
+  "sha256": "56f42b5445ce36d808197321de6abdc15c674575bff727814d5862ff1e7e395d",
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": {
+    "type": "MTResidualAdapter",
+    "inserted_layers": [3, 7, 11, 15, 19, 23],
+    "trainable_params": 12421926,
+    "init_scale": 0.001,
+    "n_protofilaments": 13,
+    "n_time_scales": 5,
+    "map_hidden_dim": 64,
+    "dropout": 0.0
+  },
+  "evaluation": {
+    "dataset": "Salesforce/wikitext wikitext-2-raw-v1 validation",
+    "seq_len": 512,
+    "tokens": 264192,
+    "base_qwen05_ppl": 20.7484,
+    "initial_500step_adapter_ppl": 15.5323,
+    "continued_26900step_adapter_ppl": 14.0843,
+    "training_logged_best_ppl": 14.0841,
+    "improvement_vs_base_percent": 32.1,
+    "improvement_vs_initial_500step_percent": 9.3,
+    "device": "NVIDIA GeForce RTX 4080, bfloat16, torch 2.9.1+cu128",
+    "eval_date": "2026-12-29"
+  },
+  "training": {
+    "dataset": "wikitext-2-raw-v1 train",
+    "seq_len": 512,
+    "batch": 4,
+    "grad_accum": 4,
+    "effective_batch_sequences": 16,
+    "lr": 0.0001,
+    "lr_schedule": "linear warmup 50 steps + cosine decay to 10%",
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "precision": "bfloat16",
+    "start_checkpoint": "llama_mt_adapter_000500.pt",
+    "run_started": "2026-12-29 02:08:48",
+    "run_stopped": "2026-12-29 17:26",
+    "wall_time_hours_approx": 15.3
+  },
+  "files": {
+    "checkpoint": "llama_mt_adapter_026900.pt",
+    "metrics": "metrics.jsonl",
+    "log": "train.log"
+  }
+}
